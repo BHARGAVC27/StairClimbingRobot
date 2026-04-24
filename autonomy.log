@@ -1,0 +1,245 @@
+[INFO] [launch]: All log files can be found below /home/bhargav/.ros/log/2026-04-20-23-10-30-940535-bhargav-virtual-machine-28889
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [28893]
+[INFO] [robot_state_publisher-2]: process started with pid [28895]
+[INFO] [spawn_entity.py-3]: process started with pid [28897]
+[INFO] [spawner-4]: process started with pid [28899]
+[INFO] [spawner-5]: process started with pid [28901]
+[INFO] [spawner-6]: process started with pid [28903]
+[INFO] [spawner-7]: process started with pid [28905]
+[robot_state_publisher-2] [INFO] [1776706831.990020346] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-2] [INFO] [1776706831.990541705] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1776706831.990764549] [robot_state_publisher]: got segment front_lidar_link
+[robot_state_publisher-2] [INFO] [1776706831.990787712] [robot_state_publisher]: got segment imu_link
+[robot_state_publisher-2] [INFO] [1776706831.990800125] [robot_state_publisher]: got segment left_accent_link
+[robot_state_publisher-2] [INFO] [1776706831.990810634] [robot_state_publisher]: got segment left_front_flipper_link
+[robot_state_publisher-2] [INFO] [1776706831.990821023] [robot_state_publisher]: got segment left_front_wheel_link
+[robot_state_publisher-2] [INFO] [1776706831.990831303] [robot_state_publisher]: got segment left_rear_flipper_link
+[robot_state_publisher-2] [INFO] [1776706831.990841101] [robot_state_publisher]: got segment left_rear_wheel_link
+[robot_state_publisher-2] [INFO] [1776706831.990851129] [robot_state_publisher]: got segment nose_link
+[robot_state_publisher-2] [INFO] [1776706831.990860877] [robot_state_publisher]: got segment right_accent_link
+[robot_state_publisher-2] [INFO] [1776706831.990870295] [robot_state_publisher]: got segment right_front_flipper_link
+[robot_state_publisher-2] [INFO] [1776706831.990880454] [robot_state_publisher]: got segment right_front_wheel_link
+[robot_state_publisher-2] [INFO] [1776706831.990889390] [robot_state_publisher]: got segment right_rear_flipper_link
+[robot_state_publisher-2] [INFO] [1776706831.990898948] [robot_state_publisher]: got segment right_rear_wheel_link
+[ERROR] [gzserver-1]: process has died [pid 28893, exit code 255, cmd 'gzserver /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/worlds/stairs.world -slibgazebo_ros_init.so -slibgazebo_ros_factory.so -slibgazebo_ros_force_system.so'].
+[spawn_entity.py-3] [INFO] [1776706833.392363029] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1776706833.393381922] [spawn_entity]: Loading entity published on topic robot_description
+[spawn_entity.py-3] [INFO] [1776706833.400019060] [spawn_entity]: Waiting for entity xml on robot_description
+[spawn_entity.py-3] [INFO] [1776706833.415355177] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1776706833.416215996] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1776706833.427461996] [spawn_entity]: Calling service /spawn_entity
+[INFO] [stair_autonomy.py-8]: process started with pid [28975]
+[stair_autonomy.py-8] [INFO] [1776706841.578434372] [stair_autonomy]: stair autonomy ready
+[spawner-7] [WARN] [1776706843.195515992] [spawner_rear_flippers_controller]: Failed getting a result from calling /controller_manager/list_controllers in 10.0. (Attempt 1 of 3.)
+[spawner-4] [WARN] [1776706843.202861667] [spawner_joint_state_broadcaster]: Failed getting a result from calling /controller_manager/list_controllers in 10.0. (Attempt 1 of 3.)
+[spawner-5] [WARN] [1776706843.254299184] [spawner_diff_drive_base_controller]: Failed getting a result from calling /controller_manager/list_controllers in 10.0. (Attempt 1 of 3.)
+[spawner-6] [WARN] [1776706843.380874632] [spawner_front_flippers_controller]: Failed getting a result from calling /controller_manager/list_controllers in 10.0. (Attempt 1 of 3.)
+[spawner-7] [WARN] [1776706853.201261410] [spawner_rear_flippers_controller]: Failed getting a result from calling /controller_manager/list_controllers in 10.0. (Attempt 2 of 3.)
+[spawner-4] [WARN] [1776706853.211942611] [spawner_joint_state_broadcaster]: Failed getting a result from calling /controller_manager/list_controllers in 10.0. (Attempt 2 of 3.)
+[spawner-5] [WARN] [1776706853.261224583] [spawner_diff_drive_base_controller]: Failed getting a result from calling /controller_manager/list_controllers in 10.0. (Attempt 2 of 3.)
+[spawner-6] [WARN] [1776706853.387949699] [spawner_front_flippers_controller]: Failed getting a result from calling /controller_manager/list_controllers in 10.0. (Attempt 2 of 3.)
+[spawner-7] [WARN] [1776706863.205812061] [spawner_rear_flippers_controller]: Failed getting a result from calling /controller_manager/list_controllers in 10.0. (Attempt 3 of 3.)
+[spawner-4] [WARN] [1776706863.219733611] [spawner_joint_state_broadcaster]: Failed getting a result from calling /controller_manager/list_controllers in 10.0. (Attempt 3 of 3.)
+[spawner-5] [WARN] [1776706863.264050841] [spawner_diff_drive_base_controller]: Failed getting a result from calling /controller_manager/list_controllers in 10.0. (Attempt 3 of 3.)
+[spawner-7] Traceback (most recent call last):
+[spawner-7]   File "/opt/ros/humble/lib/controller_manager/spawner", line 33, in <module>
+[spawner-7]     sys.exit(load_entry_point('controller-manager==2.53.1', 'console_scripts', 'spawner')())
+[spawner-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/spawner.py", line 195, in main
+[spawner-7]     if is_controller_loaded(
+[spawner-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/spawner.py", line 67, in is_controller_loaded
+[spawner-7]     controllers = list_controllers(
+[spawner-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/controller_manager_services.py", line 172, in list_controllers
+[spawner-7]     return service_caller(
+[spawner-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/controller_manager_services.py", line 150, in service_caller
+[spawner-7]     raise RuntimeError(
+[spawner-7] RuntimeError: Could not successfully call service /controller_manager/list_controllers after 3 attempts.
+[spawner-6] [WARN] [1776706863.391731081] [spawner_front_flippers_controller]: Failed getting a result from calling /controller_manager/list_controllers in 10.0. (Attempt 3 of 3.)
+[spawner-4] Traceback (most recent call last):
+[spawner-4]   File "/opt/ros/humble/lib/controller_manager/spawner", line 33, in <module>
+[spawner-4]     sys.exit(load_entry_point('controller-manager==2.53.1', 'console_scripts', 'spawner')())
+[spawner-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/spawner.py", line 195, in main
+[spawner-4]     if is_controller_loaded(
+[spawner-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/spawner.py", line 67, in is_controller_loaded
+[spawner-4]     controllers = list_controllers(
+[spawner-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/controller_manager_services.py", line 172, in list_controllers
+[spawner-4]     return service_caller(
+[spawner-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/controller_manager_services.py", line 150, in service_caller
+[spawner-4]     raise RuntimeError(
+[spawner-4] RuntimeError: Could not successfully call service /controller_manager/list_controllers after 3 attempts.
+[spawner-5] Traceback (most recent call last):
+[spawner-5]   File "/opt/ros/humble/lib/controller_manager/spawner", line 33, in <module>
+[spawner-5]     sys.exit(load_entry_point('controller-manager==2.53.1', 'console_scripts', 'spawner')())
+[spawner-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/spawner.py", line 195, in main
+[spawner-5]     if is_controller_loaded(
+[spawner-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/spawner.py", line 67, in is_controller_loaded
+[spawner-5]     controllers = list_controllers(
+[spawner-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/controller_manager_services.py", line 172, in list_controllers
+[spawner-5]     return service_caller(
+[spawner-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/controller_manager_services.py", line 150, in service_caller
+[spawner-5]     raise RuntimeError(
+[spawner-5] RuntimeError: Could not successfully call service /controller_manager/list_controllers after 3 attempts.
+[spawner-6] Traceback (most recent call last):
+[spawner-6]   File "/opt/ros/humble/lib/controller_manager/spawner", line 33, in <module>
+[spawner-6]     sys.exit(load_entry_point('controller-manager==2.53.1', 'console_scripts', 'spawner')())
+[spawner-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/spawner.py", line 195, in main
+[spawner-6]     if is_controller_loaded(
+[spawner-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/spawner.py", line 67, in is_controller_loaded
+[spawner-6]     controllers = list_controllers(
+[spawner-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/controller_manager_services.py", line 172, in list_controllers
+[spawner-6]     return service_caller(
+[spawner-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/controller_manager/controller_manager_services.py", line 150, in service_caller
+[spawner-6]     raise RuntimeError(
+[spawner-6] RuntimeError: Could not successfully call service /controller_manager/list_controllers after 3 attempts.
+[ERROR] [spawner-7]: process has died [pid 28905, exit code 1, cmd '/opt/ros/humble/lib/controller_manager/spawner rear_flippers_controller --controller-manager /controller_manager --ros-args'].
+[ERROR] [spawner-5]: process has died [pid 28901, exit code 1, cmd '/opt/ros/humble/lib/controller_manager/spawner diff_drive_base_controller --controller-manager /controller_manager --ros-args'].
+[ERROR] [spawner-4]: process has died [pid 28899, exit code 1, cmd '/opt/ros/humble/lib/controller_manager/spawner joint_state_broadcaster --controller-manager /controller_manager --ros-args'].
+[ERROR] [spawner-6]: process has died [pid 28903, exit code 1, cmd '/opt/ros/humble/lib/controller_manager/spawner front_flippers_controller --controller-manager /controller_manager --ros-args'].
+[stair_autonomy.py-8] [INFO] [1776707191.654714337] [stair_autonomy]: waiting for sensors: /odom, /imu/data, /front/scan
+[stair_autonomy.py-8] [INFO] [1776707194.689307677] [stair_autonomy]: waiting for sensors: /odom, /imu/data, /front/scan
+[stair_autonomy.py-8] [INFO] [1776707197.700894555] [stair_autonomy]: waiting for sensors: /odom, /imu/data, /front/scan
+[stair_autonomy.py-8] [INFO] [1776707670.891570867] [stair_autonomy]: waiting for sensors: /odom, /imu/data, /front/scan
+[stair_autonomy.py-8] [INFO] [1776707673.915812774] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707677.010972861] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707680.063631600] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707683.118252284] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707686.179185183] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707689.237018664] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707692.303485107] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707695.349813415] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707698.410971298] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707701.497853794] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707704.576929352] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707707.642740506] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707710.683851002] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707713.755709154] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707716.827168783] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707719.905331641] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707722.994275442] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707726.003621774] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707729.097799440] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707732.149504463] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707735.211372365] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707738.287670982] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707741.289454236] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707744.298036506] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707747.361842725] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707750.441255646] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707753.462884572] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707756.546247011] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707759.640606466] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707762.671940636] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707765.683340663] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707768.785383803] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707771.866541403] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707774.871409589] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707777.880786710] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707780.892119172] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707783.921954001] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707786.972402916] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707790.006391380] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707793.038603637] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707796.072084704] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707799.097252916] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707802.118323705] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707805.163232783] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707808.183172326] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707811.207324009] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707814.235783087] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707817.264392806] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707820.296693727] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707823.315557404] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707826.321955819] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707829.362663203] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776707832.406295463] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708120.739644697] [stair_autonomy]: waiting for sensors: /odom
+[robot_state_publisher-2] [WARN] [1776708121.607362632] [robot_state_publisher]: Moved backwards in time, re-publishing joint transforms!
+[stair_autonomy.py-8] [INFO] [1776708123.785044111] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708126.884778672] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708129.957536105] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708133.008593488] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708136.081375532] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708139.138571055] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708142.186838307] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708145.240169072] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708148.267470872] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708151.314175169] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708154.362904067] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708157.419266312] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708160.509407594] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708163.598515309] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708166.667723518] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708169.746317227] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708172.842201654] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708175.945418321] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708178.993077211] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708182.056774261] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708185.103176898] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708188.149255977] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708191.208236873] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708194.262670223] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708197.339176025] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708200.411035998] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708203.476391063] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708206.508948524] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708209.553487313] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708212.599449654] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708215.662565866] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708218.716310973] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708221.771673436] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708224.825677841] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708227.885440033] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708230.947359383] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708234.028486780] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708237.075924747] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708240.129712127] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708243.194214213] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708246.234903339] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708249.292250711] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708252.348776479] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708255.404131376] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708258.458147970] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708261.499127497] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708264.549594209] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708267.590027931] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708270.650191887] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708273.713453184] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708276.767304282] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708279.817726129] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708282.881167270] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708285.952558862] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708289.007861285] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708292.038540143] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708295.076034129] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708298.104461579] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708301.173994191] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708304.224284195] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708307.275656523] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708310.323040362] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708313.374988256] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708316.434465620] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708319.482872920] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708322.522040565] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708325.579325002] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708328.629617015] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708331.691484767] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708334.747565166] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708337.793958460] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708340.844954674] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708343.910467398] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708346.976486456] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708350.047489408] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708353.105055488] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708356.144286216] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708359.212520515] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708362.259201150] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708365.310623705] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708368.371988391] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708371.439683228] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708374.452125127] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708377.519014838] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708380.602873660] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708383.676304656] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708386.737388089] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708389.803371523] [stair_autonomy]: waiting for sensors: /odom
+[stair_autonomy.py-8] [INFO] [1776708392.803397636] [stair_autonomy]: waiting for sensors: /odom

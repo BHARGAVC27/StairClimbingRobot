@@ -1,0 +1,33 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/lib/stair_climber_description/teleop_keyboard.py
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/lib/stair_climber_description/stair_autonomy.py
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/lib/stair_climber_description/advanced_climbing.py
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/lib/stair_climber_description/record_demo.py
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/lib/stair_climber_description/play_demo.py
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/config/controllers.yaml
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/config/ekf.yaml
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/launch/__pycache__/autonomy.launch.cpython-310.pyc
+-- Symlinking: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/launch/__pycache__/sim.launch.cpython-310.pyc
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/launch/advanced_autonomy.launch.py
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/launch/autonomy.launch.py
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/launch/sim.launch.py
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/meshes/.keep
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/rviz/view_robot.rviz
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/urdf/stair_climber.urdf.xacro
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/worlds/stairs.world
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/ament_index/resource_index/package_run_dependencies/stair_climber_description
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/ament_index/resource_index/parent_prefix_path/stair_climber_description
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/environment/path.sh
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/environment/path.dsv
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/local_setup.bash
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/local_setup.sh
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/local_setup.zsh
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/local_setup.dsv
+-- Symlinking: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/package.dsv
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/ament_index/resource_index/packages/stair_climber_description
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/cmake/stair_climber_descriptionConfig.cmake
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/cmake/stair_climber_descriptionConfig-version.cmake
+-- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/package.xml

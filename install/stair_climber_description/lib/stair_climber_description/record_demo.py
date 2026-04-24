@@ -1,0 +1,1 @@
+/home/bhargav/stair_robot_ws/src/stair_climber_description/scripts/record_demo.py

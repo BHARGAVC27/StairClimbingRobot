@@ -1,0 +1,36 @@
+[30.032s] Invoking command in '/home/bhargav/stair_robot_ws/build/stair_climber_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/bhargav/stair_robot_ws/src/stair_climber_description -DCMAKE_INSTALL_PREFIX=/home/bhargav/stair_robot_ws/install/stair_climber_description
+[30.070s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[30.373s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[30.590s] -- Configuring done
+[30.599s] -- Generating done
+[30.603s] -- Build files have been written to: /home/bhargav/stair_robot_ws/build/stair_climber_description
+[30.611s] Invoked command in '/home/bhargav/stair_robot_ws/build/stair_climber_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/bhargav/stair_robot_ws/src/stair_climber_description -DCMAKE_INSTALL_PREFIX=/home/bhargav/stair_robot_ws/install/stair_climber_description
+[30.615s] Invoking command in '/home/bhargav/stair_robot_ws/build/stair_climber_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/bhargav/stair_robot_ws/build/stair_climber_description -- -j8 -l8
+[60.050s] Invoked command in '/home/bhargav/stair_robot_ws/build/stair_climber_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/bhargav/stair_robot_ws/build/stair_climber_description -- -j8 -l8
+[60.083s] Invoking command in '/home/bhargav/stair_robot_ws/build/stair_climber_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/bhargav/stair_robot_ws/build/stair_climber_description
+[60.106s] -- Install configuration: ""
+[60.107s] -- Execute custom install script
+[60.107s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/lib/stair_climber_description/teleop_keyboard.py
+[60.107s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/lib/stair_climber_description/stair_autonomy.py
+[60.108s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/config/controllers.yaml
+[60.108s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/launch/__pycache__/sim.launch.cpython-310.pyc
+[60.109s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/launch/sim.launch.py
+[60.109s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/meshes/.keep
+[60.109s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/urdf/stair_climber.urdf.xacro
+[60.110s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/worlds/stairs.world
+[60.110s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/ament_index/resource_index/package_run_dependencies/stair_climber_description
+[60.110s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/ament_index/resource_index/parent_prefix_path/stair_climber_description
+[60.111s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/environment/ament_prefix_path.sh
+[60.111s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/environment/ament_prefix_path.dsv
+[60.111s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/environment/path.sh
+[60.112s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/environment/path.dsv
+[60.112s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/local_setup.bash
+[60.113s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/local_setup.sh
+[60.113s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/local_setup.zsh
+[60.113s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/local_setup.dsv
+[60.113s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/package.dsv
+[60.114s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/ament_index/resource_index/packages/stair_climber_description
+[60.114s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/cmake/stair_climber_descriptionConfig.cmake
+[60.115s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/cmake/stair_climber_descriptionConfig-version.cmake
+[60.115s] -- Up-to-date symlink: /home/bhargav/stair_robot_ws/install/stair_climber_description/share/stair_climber_description/package.xml
+[90.081s] Invoked command in '/home/bhargav/stair_robot_ws/build/stair_climber_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/bhargav/stair_robot_ws/build/stair_climber_description
